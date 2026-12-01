@@ -11,7 +11,7 @@
 // const body = document.body;
 // const page = body.dataset.page || 'home';
 // const role = body.dataset.role;
-const app = document.querySelector('#app');
+// const app = document.querySelector('#app');
 
 if (page === 'home') app.innerHTML = home();
 else if (page === 'access-denied') app.innerHTML = accessDenied();
