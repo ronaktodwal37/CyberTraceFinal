@@ -6,7 +6,7 @@ import { authPage } from './render-auth.js';
 import { citizenPage, policePage, adminPage } from './render-portal.js';
 import { bindInteractions } from './interactions.js';
 
-// seed();
+seed();
 
 // const body = document.body;
 // const page = body.dataset.page || 'home';
