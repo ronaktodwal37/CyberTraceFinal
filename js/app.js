@@ -10,7 +10,7 @@
 
 // const body = document.body;
 // const page = body.dataset.page || 'home';
-const role = body.dataset.role;
+// const role = body.dataset.role;
 const app = document.querySelector('#app');
 
 if (page === 'home') app.innerHTML = home();
