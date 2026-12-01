@@ -1,4 +1,4 @@
-// import { seed } from './storage.js';
+import { seed } from './storage.js';
 // import { guard } from './auth.js';
 // import { shell } from './components.js';
 // import { home, publicPage, accessDenied } from './render-public.js';
@@ -16,7 +16,7 @@
 // if (page === 'home') app.innerHTML = home();
 // else if (page === 'access-denied') app.innerHTML = accessDenied();
 // else if (body.dataset.auth === 'true') app.innerHTML = authPage(page);
-// else if (body.dataset.public === 'true') app.innerHTML = publicPage(page);
+// else if (body.dataset.public === 'true') app.innerHTML = publicPage(page); 
 else if (role) {
   const user = guard(role);
   if (user) {
