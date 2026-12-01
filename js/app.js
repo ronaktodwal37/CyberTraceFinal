@@ -9,7 +9,7 @@ import { bindInteractions } from './interactions.js';
 seed();
 
 const body = document.body;
-// const page = body.dataset.page || 'home';
+const page = body.dataset.page || 'home';
 // const role = body.dataset.role;
 // const app = document.querySelector('#app');
 
