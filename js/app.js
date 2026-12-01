@@ -1,5 +1,5 @@
 import { seed } from './storage.js';
-// import { guard } from './auth.js';
+import { guard } from './auth.js';
 // import { shell } from './components.js';
 // import { home, publicPage, accessDenied } from './render-public.js';
 // import { authPage } from './render-auth.js';
