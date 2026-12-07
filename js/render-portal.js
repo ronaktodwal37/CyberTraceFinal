@@ -1,6 +1,6 @@
 import { pageIntro } from './components.js';
 import { cases, alerts, entities, scenarios } from './data.js';
-// import { barChart, donutChart, networkGraph, rajasthanMap } from './charts.js';
+import { barChart, donutChart, networkGraph, rajasthanMap } from './charts.js';
 // import { get, url } from './storage.js';
 
 // const allCases = () => [...get('custom_cases', []), ...cases];
