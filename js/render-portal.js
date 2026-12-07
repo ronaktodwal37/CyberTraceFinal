@@ -6,7 +6,7 @@ import { get, url } from './storage.js';
 // const allCases = () => [...get('custom_cases', []), ...cases];
 // const allAlerts = () => [...get('custom_alerts', []), ...alerts];
 
-const stats = items => `<div class="grid grid-4 stats">${items.map(x=>`<article class="card stat"><span class="stat-label">${x[0]}</span><strong class="stat-value">${x[1]}</strong><span class="stat-change">${x[2]||'Synthetic demonstration'}</span></article>`).join('')}</div>`;
+// const stats = items => `<div class="grid grid-4 stats">${items.map(x=>`<article class="card stat"><span class="stat-label">${x[0]}</span><strong class="stat-value">${x[1]}</strong><span class="stat-change">${x[2]||'Synthetic demonstration'}</span></article>`).join('')}</div>`;
 const caseTable = () => `<div class="table-wrap"><table><thead><tr><th>Case ID</th><th>Category</th><th>District</th><th>Priority</th><th>Status</th><th>Assigned</th></tr></thead><tbody data-cases-body>${allCases().map(c=>`<tr data-case="${c.id}"><td><a href="${url(`police/case-details.html?id=${c.id}`)}" style="color:var(--pink-soft);font-weight:700">${c.id}</a></td><td>${c.category}</td><td>${c.district}</td><td><span class="badge ${c.priority==='Critical'||c.priority==='High'?'danger':'warning'}">${c.priority}</span></td><td>${c.status}</td><td>${c.officer}</td></tr>`).join('')}</tbody></table></div>`;
 
 export function citizenPage(page,user) {
