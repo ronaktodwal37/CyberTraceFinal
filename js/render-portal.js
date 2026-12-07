@@ -3,7 +3,7 @@ import { cases, alerts, entities, scenarios } from './data.js';
 import { barChart, donutChart, networkGraph, rajasthanMap } from './charts.js';
 import { get, url } from './storage.js';
 
-// const allCases = () => [...get('custom_cases', []), ...cases];
+const allCases = () => [...get('custom_cases', []), ...cases];
 // const allAlerts = () => [...get('custom_alerts', []), ...alerts];
 
 // const stats = items => `<div class="grid grid-4 stats">${items.map(x=>`<article class="card stat"><span class="stat-label">${x[0]}</span><strong class="stat-value">${x[1]}</strong><span class="stat-change">${x[2]||'Synthetic demonstration'}</span></article>`).join('')}</div>`;
