@@ -1,4 +1,4 @@
-import { publicNav, footer, logo } from './components.js';
+// import { publicNav, footer, logo } from './components.js';
 // import { innovations, alerts } from './data.js';
 // import { url } from './storage.js';
 
