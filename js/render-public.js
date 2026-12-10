@@ -1,5 +1,5 @@
-// import { publicNav, footer, logo } from './components.js';
-// import { innovations, alerts } from './data.js';
+import { publicNav, footer, logo } from './components.js';
+import { innovations, alerts } from './data.js';
 import { url } from './storage.js';
 
 const innovationCards = () => innovations.map((item,i)=>`<article class="card feature-card"><span class="feature-no">${String(i+1).padStart(2,'0')} / 10</span><div class="feature-icon">${i%2?'◇':'⌁'}</div><h3>${item[0]}</h3><p>${item[1]}</p><a href="${url('features.html')}" class="eyebrow">Explore →</a></article>`).join('');
